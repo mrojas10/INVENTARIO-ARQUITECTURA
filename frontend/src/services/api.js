@@ -2,7 +2,7 @@
  * Servicio para realizar peticiones a la API
  */
 
-const API_BASE_URL = 'http://localhost/GESTOR_INVENTARIO/backend/api';
+const API_BASE_URL = 'http://localhost/INVENTARIO-ARQUITECTURA/backend/api';
 
 class ApiService {
   get API_BASE_URL() {

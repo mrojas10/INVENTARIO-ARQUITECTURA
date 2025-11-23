@@ -1,5 +1,5 @@
 RewriteEngine On
-RewriteBase /GESTOR_INVENTARIO/backend/api/
+RewriteBase /INVENTARIO-ARQUITECTURA/backend/api/
 
 # Habilitar CORS para desarrollo
 <IfModule mod_headers.c>
